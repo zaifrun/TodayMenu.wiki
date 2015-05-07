@@ -8,7 +8,7 @@ First a few screenshots so you can get an idea of the app here:
 <br>
 This is the first screen, where the user selects the "menu" he had today.
 <br>
-![](http://pondar.dk/wear/screen1.png)
+![](http://pondar.dk/wear/screen1.png) <br>
 This is the statistics screen, where the user can see stats of what the previously had
 <br>
 ![](http://pondar.dk/wear/screen2.png)
@@ -17,7 +17,7 @@ This is the screen where the user can input new choices to choose from with voic
 ![](http://pondar.dk/wear/screen3.png)
 <br>
 In this screen the user can simply delete all the previously collected data and also reset
-all the various choices previously inputted via voice commands.
+all the various choices previously inputted via voice commands. <br>
 ![](http://pondar.dk/wear/screen4.png)
 
 
