@@ -13,7 +13,8 @@ This is the statistics screen, where the user can see stats of what the previous
 <br>
 ![](http://pondar.dk/wear/screen2.png)
 <br>
-This is the screen where the user can input new choices to choose from with voice commands.
+This is the screen where the user can input new choices to choose from with voice 
+commands. <br>
 ![](http://pondar.dk/wear/screen3.png)
 <br>
 In this screen the user can simply delete all the previously collected data and also reset
