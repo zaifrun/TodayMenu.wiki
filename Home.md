@@ -20,5 +20,12 @@ commands. <br>
 In this screen the user can simply delete all the previously collected data and also reset
 all the various choices previously inputted via voice commands. <br>
 ![](http://pondar.dk/wear/screen4.png)
+<br>
+<br>
+Before the user is allowed to reset any choices or data, we should probably
+show a confirmation - so this is also included in the app (simply made with
+a standard AlertDialog)
+![](http://pondar.dk/wear/deletestats_confirmationscreen.png)
+
 
 
