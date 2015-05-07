@@ -6,12 +6,12 @@ very first time.
 
 First a few screenshots so you can get an idea of the app here:
 
-![](https://drive.google.com/file/d/0B4OLBRkeTUxAV0RibTJEUEY1ZUU/view?usp=sharing)
+![](http://pondar.dk/wear/screen1.png)
 
-![](https://drive.google.com/file/d/0B4OLBRkeTUxASEhPVEZsZ1NUNlE/view?usp=sharing)
+![](http://pondar.dk/wear/screen2.png)
 
-![](https://drive.google.com/file/d/0B4OLBRkeTUxARVZUM1Zycmk5TXM/view?usp=sharing)
+![](http://pondar.dk/wear/screen3.png)
 
-![](https://drive.google.com/file/d/0B4OLBRkeTUxAZG1HRWFVOExYVUE/view?usp=sharing)
+![](http://pondar.dk/wear/screen4.png)
 
 
