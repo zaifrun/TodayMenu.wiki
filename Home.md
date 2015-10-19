@@ -27,5 +27,7 @@ show a confirmation - so this is also included in the app (simply made with
 a standard AlertDialog)
 ![](http://pondar.dk/wear/deletestats_confirmationscreen.png)
 
+Please take a look into the below article for more info 
 
+http://www.codeproject.com/Articles/1038261/Android-Wear-Demo-App-TodayMenu
 
